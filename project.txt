@@ -1,2 +1,2 @@
 TITLE: Git Lab
-STATUS: Ready
+STATUS: READY

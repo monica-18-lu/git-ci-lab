@@ -14,4 +14,4 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y diffutils
       - name: Run text file test
-        run: diff -u --strip-trailing-cr tests/expected.txt project.txt
+        run: diff -u --strip-trailing-cr test/expected.txt project.txt
